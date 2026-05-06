@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ITパスポート 完全対策クイズ | 1000問マスター</title>
+  <meta name="description" content="ITパスポート試験完全対策。1000問の本格問題でITの基礎知識をしっかり身につけよう。ストラテジ・マネジメント・テクノロジ全分野対応。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Promo Banner -->
+  <div class="promo-banner" id="promo-banner">
+    <span>🎓 ITパスポート試験対策 — 全1000問収録・完全無料</span>
+    <button class="promo-close" id="promo-close" aria-label="バナーを閉じる">✕</button>
+  </div>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav" id="top-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-badge">IT</span>
+        <span class="logo-text">パスポート<span class="logo-yellow">Quiz</span></span>
+      </div>
+      <div class="nav-links" id="nav-links">
+        <a href="#" class="nav-link" data-view="home">ホーム</a>
+        <a href="#" class="nav-link" data-view="categories">分野別</a>
+        <a href="#" class="nav-link" data-view="stats">成績</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-primary" id="nav-start-btn">学習スタート</button>
+        <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =================== HOME VIEW =================== -->
+  <div id="view-home" class="view active">
+
+    <!-- Hero Section -->
+    <section class="hero-band">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-tag-yellow">🏆 合格への近道</span>
+        </div>
+        <h1 class="hero-title">ITパスポートを<br />完全攻略しよう</h1>
+        <p class="hero-subtitle">全1000問の本格問題で、ストラテジ・マネジメント・テクノロジの全分野を徹底対策。合格まで一緒に走り抜けよう。</p>
+        <div class="hero-cta-row">
+          <button class="btn-primary btn-lg" id="hero-start-btn">今すぐ始める</button>
+          <button class="btn-secondary btn-lg" id="hero-categories-btn">分野を選ぶ</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">1,000</span>
+            <span class="stat-label">問収録</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">3</span>
+            <span class="stat-label">分野対応</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">無料</span>
+            <span class="stat-label">で学べる</span>
+          </div>
+        </div>
+      </div>
+      <!-- Decorative board mockup -->
+      <div class="hero-mockup">
+        <div class="mockup-card mockup-main">
+          <div class="mockup-header">
+            <div class="mockup-dots"><span></span><span></span><span></span></div>
+            <span class="mockup-title-text">問題 No.427</span>
+          </div>
+          <div class="mockup-question">「ファイアウォール」の主な役割として最も適切なものはどれか？</div>
+          <div class="mockup-options">
+            <div class="mockup-option correct">✓ 不正アクセスを遮断する</div>
+            <div class="mockup-option">ウイルスを駆除する</div>
+            <div class="mockup-option">データを暗号化する</div>
+            <div class="mockup-option">バックアップを取得する</div>
+          </div>
+        </div>
+        <div class="mockup-sticky mockup-sticky-1">セキュリティ<br />ポイント！</div>
+        <div class="mockup-sticky mockup-sticky-2">テクノロジ<br />分野</div>
+        <div class="mockup-progress-mini">
+          <div class="progress-mini-bar">
+            <div class="progress-mini-fill" style="width: 42%"></div>
+          </div>
+          <span>427 / 1000問</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Cards Section -->
+    <section class="features-section">
+      <div class="container">
+        <h2 class="section-title">3つの分野で<br />完全対策</h2>
+        <p class="section-subtitle">ITパスポート試験の出題分野を完全カバー。苦手分野を集中的に対策できます。</p>
+        <div class="feature-cards-grid">
+          <div class="feature-card card-yellow" data-category="strategy">
+            <div class="feature-icon">📊</div>
+            <div class="feature-badge">ストラテジ系</div>
+            <h3 class="feature-title">経営・戦略・法務</h3>
+            <p class="feature-desc">企業活動・法律・マネジメント・経営戦略など、ビジネスに必須の知識を問う問題群。</p>
+            <div class="feature-count">333問</div>
+            <button class="btn-primary feature-btn" data-category="strategy">この分野を学ぶ →</button>
+          </div>
+          <div class="feature-card card-teal" data-category="management">
+            <div class="feature-icon">⚙️</div>
+            <div class="feature-badge">マネジメント系</div>
+            <h3 class="feature-title">プロジェクト・サービス管理</h3>
+            <p class="feature-desc">プロジェクトマネジメント・サービスマネジメント・システム開発技術を網羅。</p>
+            <div class="feature-count">333問</div>
+            <button class="btn-primary feature-btn" data-category="management">この分野を学ぶ →</button>
+          </div>
+          <div class="feature-card card-coral" data-category="technology">
+            <div class="feature-icon">💻</div>
+            <div class="feature-badge">テクノロジ系</div>
+            <h3 class="feature-title">コンピュータ・ネットワーク・セキュリティ</h3>
+            <p class="feature-desc">ハードウェア・ソフトウェア・ネットワーク・情報セキュリティまで幅広く出題。</p>
+            <div class="feature-count">334問</div>
+            <button class="btn-primary feature-btn" data-category="technology">この分野を学ぶ →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-dark">
+          <h2 class="cta-title">全問ランダムで<br />本番形式に挑戦</h2>
+          <p class="cta-subtitle">ITパスポートの本番試験と同じ形式で、全分野からランダムに出題。本番前の総仕上げに。</p>
+          <button class="btn-on-dark btn-lg" id="random-all-btn">ランダム100問に挑戦</button>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /#view-home -->
+
+  <!-- =================== CATEGORIES VIEW =================== -->
+  <div id="view-categories" class="view">
+    <div class="container page-container">
+      <div class="page-header">
+        <h1 class="page-title">分野を選ぶ</h1>
+        <p class="page-subtitle">学習したい分野・モードを選択してクイズをスタートしましょう。</p>
+      </div>
+      <div class="mode-grid">
+        <div class="mode-card" id="mode-all">
+          <div class="mode-icon">🎯</div>
+          <h3>全問ランダム</h3>
+          <p>全1000問からランダムに出題</p>
+          <div class="mode-settings">
+            <label>問題数</label>
+            <select id="count-all" class="select-input">
+              <option value="10">10問</option>
+              <option value="20">20問</option>
+              <option value="50" selected>50問</option>
+              <option value="100">100問</option>
+            </select>
+          </div>
+          <button class="btn-primary" data-start="all">スタート</button>
+        </div>
+        <div class="mode-card" id="mode-strategy">
+          <div class="mode-icon">📊</div>
+          <h3>ストラテジ系</h3>
+          <p>経営・戦略・法務 333問</p>
+          <div class="mode-settings">
+            <label>問題数</label>
+            <select id="count-strategy" class="select-input">
+              <option value="10">10問</option>
+              <option value="20">20問</option>
+              <option value="50" selected>50問</option>
+              <option value="100">100問</option>
+            </select>
+          </div>
+          <button class="btn-primary" data-start="strategy">スタート</button>
+        </div>
+        <div class="mode-card" id="mode-management">
+          <div class="mode-icon">⚙️</div>
+          <h3>マネジメント系</h3>
+          <p>PM・サービス管理 333問</p>
+          <div class="mode-settings">
+            <label>問題数</label>
+            <select id="count-management" class="select-input">
+              <option value="10">10問</option>
+              <option value="20">20問</option>
+              <option value="50" selected>50問</option>
+              <option value="100">100問</option>
+            </select>
+          </div>
+          <button class="btn-primary" data-start="management">スタート</button>
+        </div>
+        <div class="mode-card" id="mode-technology">
+          <div class="mode-icon">💻</div>
+          <h3>テクノロジ系</h3>
+          <p>コンピュータ・セキュリティ 334問</p>
+          <div class="mode-settings">
+            <label>問題数</label>
+            <select id="count-technology" class="select-input">
+              <option value="10">10問</option>
+              <option value="20">20問</option>
+              <option value="50" selected>50問</option>
+              <option value="100">100問</option>
+            </select>
+          </div>
+          <button class="btn-primary" data-start="technology">スタート</button>
+        </div>
+        <div class="mode-card mode-card-dark" id="mode-review">
+          <div class="mode-icon">❌</div>
+          <h3>間違えた問題</h3>
+          <p>苦手な問題を重点的に復習</p>
+          <button class="btn-on-dark" data-start="wrong">スタート</button>
+        </div>
+        <div class="mode-card" id="mode-bookmark">
+          <div class="mode-icon">🔖</div>
+          <h3>ブックマーク</h3>
+          <p>あとで復習したい問題をまとめて</p>
+          <button class="btn-primary" data-start="bookmarked">スタート</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================== QUIZ VIEW =================== -->
+  <div id="view-quiz" class="view">
+    <div class="quiz-layout">
+      <!-- Quiz Header -->
+      <div class="quiz-header">
+        <button class="btn-ghost quiz-back-btn" id="quiz-back">← 戻る</button>
+        <div class="quiz-progress-wrapper">
+          <div class="quiz-progress-info">
+            <span id="quiz-current">1</span>/<span id="quiz-total">50</span>問
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progress-bar-fill"></div>
+          </div>
+        </div>
+        <div class="quiz-score-badge">
+          <span id="quiz-correct-count">0</span>正解
+        </div>
+      </div>
+
+      <!-- Quiz Body -->
+      <div class="quiz-body">
+        <div class="quiz-meta">
+          <span class="badge-category" id="quiz-category-badge">テクノロジ系</span>
+          <button class="btn-bookmark" id="quiz-bookmark-btn" aria-label="ブックマーク">🔖</button>
+        </div>
+        <div class="quiz-question-card">
+          <div class="question-number">問 <span id="question-number">1</span></div>
+          <div class="question-text" id="question-text">問題文がここに表示されます</div>
+        </div>
+        <div class="options-grid" id="options-grid">
+          <!-- Options injected by JS -->
+        </div>
+
+        <!-- Explanation Panel (hidden until answered) -->
+        <div class="explanation-panel" id="explanation-panel">
+          <div class="explanation-result" id="explanation-result">
+            <span class="result-icon" id="result-icon">✓</span>
+            <span class="result-text" id="result-text">正解！</span>
+          </div>
+          <div class="explanation-content">
+            <h4>解説</h4>
+            <p id="explanation-text">解説テキストがここに表示されます</p>
+          </div>
+          <button class="btn-primary btn-next" id="next-btn">次の問題へ →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================== RESULT VIEW =================== -->
+  <div id="view-result" class="view">
+    <div class="container result-container">
+      <div class="result-card">
+        <div class="result-trophy">🏆</div>
+        <h2 class="result-title">クイズ完了！</h2>
+        <div class="result-score-display">
+          <span id="result-score">0</span>
+          <span class="result-score-denom">/ <span id="result-total">50</span></span>
+        </div>
+        <div class="result-percentage">
+          <span id="result-percent">0</span>% 正解
+        </div>
+        <div class="result-grade" id="result-grade"></div>
+        <div class="result-stats-row">
+          <div class="result-stat">
+            <span class="rs-val" id="rs-correct">0</span>
+            <span class="rs-label">正解</span>
+          </div>
+          <div class="result-stat rs-wrong">
+            <span class="rs-val" id="rs-wrong">0</span>
+            <span class="rs-label">不正解</span>
+          </div>
+          <div class="result-stat">
+            <span class="rs-val" id="rs-total">0</span>
+            <span class="rs-label">出題数</span>
+          </div>
+        </div>
+        <div class="result-actions">
+          <button class="btn-primary btn-lg" id="retry-btn">もう一度挑戦</button>
+          <button class="btn-secondary btn-lg" id="review-wrong-btn">間違えた問題を復習</button>
+          <button class="btn-ghost btn-lg" id="result-home-btn">ホームに戻る</button>
+        </div>
+      </div>
+      <!-- Wrong answers list -->
+      <div class="wrong-list" id="wrong-list">
+        <h3 class="wrong-list-title">間違えた問題一覧</h3>
+        <div id="wrong-items"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================== STATS VIEW =================== -->
+  <div id="view-stats" class="view">
+    <div class="container page-container">
+      <div class="page-header">
+        <h1 class="page-title">学習成績</h1>
+        <p class="page-subtitle">これまでの学習履歴と得意・苦手分野を確認できます。</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card stat-card-main">
+          <div class="stat-card-icon">🎯</div>
+          <div class="stat-card-value" id="stat-total-answered">0</div>
+          <div class="stat-card-label">総回答数</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon">✅</div>
+          <div class="stat-card-value" id="stat-total-correct">0</div>
+          <div class="stat-card-label">正解数</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon">📈</div>
+          <div class="stat-card-value" id="stat-accuracy">0%</div>
+          <div class="stat-card-label">正答率</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon">🔖</div>
+          <div class="stat-card-value" id="stat-bookmarks">0</div>
+          <div class="stat-card-label">ブックマーク数</div>
+        </div>
+      </div>
+      <div class="category-stats">
+        <h3 class="category-stats-title">分野別 正答率</h3>
+        <div class="category-stat-item">
+          <div class="cs-info">
+            <span class="cs-icon">📊</span>
+            <span class="cs-name">ストラテジ系</span>
+            <span class="cs-rate" id="cs-strategy-rate">-%</span>
+          </div>
+          <div class="cs-bar"><div class="cs-fill cs-strategy" id="cs-strategy-bar"></div></div>
+        </div>
+        <div class="category-stat-item">
+          <div class="cs-info">
+            <span class="cs-icon">⚙️</span>
+            <span class="cs-name">マネジメント系</span>
+            <span class="cs-rate" id="cs-management-rate">-%</span>
+          </div>
+          <div class="cs-bar"><div class="cs-fill cs-management" id="cs-management-bar"></div></div>
+        </div>
+        <div class="category-stat-item">
+          <div class="cs-info">
+            <span class="cs-icon">💻</span>
+            <span class="cs-name">テクノロジ系</span>
+            <span class="cs-rate" id="cs-technology-rate">-%</span>
+          </div>
+          <div class="cs-bar"><div class="cs-fill cs-technology" id="cs-technology-bar"></div></div>
+        </div>
+      </div>
+      <button class="btn-secondary" id="reset-stats-btn">成績をリセット</button>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
